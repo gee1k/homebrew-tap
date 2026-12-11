@@ -1,9 +1,9 @@
 class Upic < Formula
   desc "Companion CLI and STDIO MCP bridge for uPic 2.x on macOS"
   homepage "https://upic.svend.cc"
-  url "https://github.com/gee1k/uPic-Integrations/releases/download/v2.1.2/uPic-cli-macos.tar.gz"
-  version "2.1.2"
-  sha256 "ecd970c41e03d3f974b7e1d3a40b5ff11bff064c8975b17f8338b5ccd1473dfe"
+  url "https://github.com/gee1k/uPic-Integrations/releases/download/v2.1.3/uPic-cli-macos.tar.gz"
+  version "2.1.3"
+  sha256 "94bcdf7bb3611888fcd658de7efe1e650ccb5841bec326a4f77aa7a3b897d078"
   license "MIT"
 
   depends_on :macos
